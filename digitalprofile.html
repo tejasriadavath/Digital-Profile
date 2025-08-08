@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Profile</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    .profile-container {
+        width: 80%;
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .section {
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .section h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 10px;
+    }
+
+    .section p {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .edit-options {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .edit-options button {
+        padding: 10px 20px;
+        margin: 0 10px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+        background-color: #007bff;
+        color: #fff;
+        transition: background-color 0.3s ease;
+    }
+
+    .edit-options button:hover {
+        background-color: #0056b3;
+    }
+</style>
+</head>
+<body>
+
+<div class="profile-container" id="profileContainer">
+    <div class="section" id="personalInfo">
+        <h2>Personal Information</h2>
+        <p>Name: John</p>
+        <p>Age: 42</p>
+        <p>Email: Johndavis@gmail.com</p>
+        <button onclick="changeBackgroundColor('personalInfo')">Change Color</button>
+    </div>
+    <div class="section" id="Education">
+        <h2>Education</h2>
+        <p>Btech: computer science engineering</p>
+        <p>University: XYZ engineering college</p>
+        <p>Year of Graduation: 2026</p>
+        <button onclick="changeBackgroundColor('education')">Change Color</button>
+    </div>
+    <div class="section" id="skills">
+        <h2>Skills</h2>
+        <p>Programming Languages: JavaScript, Python, HTML/CSS</p>
+        <p>Frameworks/Libraries: React, Node.js, Django</p>
+        <p>Other Skills: Problem Solving, Teamwork, Communication</p>
+        <button onclick="changeBackgroundColor('skills')">Change Color</button>
+    </div>
+    <div class="section" id="hobbies">
+        <h2>Hobbies</h2>
+        <p>Reading😉</p>
+        <p>Traveling🤩</p>
+        <p>Photography😋</p>
+        <button onclick="changeBackgroundColor('hobbies')">Change Color</button>
+    </div>
+    <div class="edit-options">
+        <button onclick="changeBackgroundColor('page')">Change Page Color</button>
+    </div>
+</div>
+
+<script>
+    function changeBackgroundColor(elementId) {
+        var color = prompt("Enter new background color:");
+        if (color) {
+            if (elementId === 'page') {
+                document.body.style.backgroundColor = color;
+            } else {
+                document.getElementById(elementId).style.backgroundColor = color;
+            }
+        }
+    }
+</script>
+
+</body>
+</html>
